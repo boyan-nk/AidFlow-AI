@@ -1,0 +1,20 @@
+Analyze this charity help request.
+
+Situation: [Situation]
+Location: [Location]
+Immediate risk: [Yes/No]
+
+Return only:
+Category:
+Priority:
+Required help:
+Volunteer type:
+Suggested action:
+
+If Immediate risk is Yes, set Priority to Critical and Suggested action exactly to:
+Immediate human review required.
+
+Keep each answer short and practical.
+Suggested action should be one short sentence with clear instructions.
+Do not invent missing details.
+Do not give medical or legal advice.

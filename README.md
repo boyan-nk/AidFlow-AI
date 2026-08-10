@@ -1,24 +1,24 @@
 # AidFlow AI
 
-AidFlow AI is a small **no-code AI automation** that turns charity help requests into structured volunteer actions.
+AidFlow AI is a small no-code workflow that turns charity help requests into structured volunteer actions.
 
-## How it works
+## Workflow
 
-**Google Form → Google Sheets → Make → AI → Google Sheets**
+**Google Form -> Google Sheets -> Make -> AI -> Google Sheets**
 
-A person submits:
-- what help is needed
+A request includes:
+- help needed
 - location
-- whether there is an immediate safety risk
+- immediate safety risk
 
-AI returns:
+The AI returns:
 - Category
 - Priority
 - Required help
 - Volunteer type
 - Suggested action
 
-If an immediate risk is marked **Yes**, the request is treated as **Critical** and requires human review.
+If immediate risk is marked **Yes**, the request is treated as **Critical** and sent for human review.
 
 ## Tools
 
@@ -41,15 +41,14 @@ If an immediate risk is marked **Yes**, the request is treated as **Critical** a
 
 ## What I learned
 
-This project helped me understand how a no-code automation can watch for new data, send it to an AI model, process the result, and write it back automatically.
+I learned how to connect a form, spreadsheet, automation platform and AI model into one working no-code flow.
 
 ## Scope
 
-This is a **portfolio/demo project using synthetic data**. It is not an emergency, medical, or social-service system, and AI output should be reviewed by a person before real-world use.
+Portfolio demo using synthetic data only. It is not an emergency, medical or social-service system. Real requests should be reviewed by a person.
 
-## Possible next steps
+## Next steps
 
-- Match requests with available volunteers
-- Send automatic notifications
+- Match requests with volunteers
+- Add automatic notifications
 - Add more request categories
-- Test the workflow with a real charity organization
